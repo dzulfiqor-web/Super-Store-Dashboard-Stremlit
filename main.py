@@ -21,7 +21,7 @@ st.set_page_config(
 # LOAD DATA 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("Data/Sample - Superstore.csv", encoding="latin1")
+    df = pd.read_csv("Sample - Superstore.csv", encoding="latin1")
     df["Order Date"] = pd.to_datetime(df["Order Date"])
     return df
 
@@ -163,3 +163,4 @@ elif menu == "Model":
                 st.success("💲 Order ini kemungkinan menghasilkan **Profit**.")
             else:
                 st.error("📉 Order ini kemungkinan mengalami **Kerugian**.")
+
